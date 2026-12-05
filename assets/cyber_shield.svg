@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Cybersecurity shield and digital protection">
+  <rect width="320" height="200" rx="16" fill="#0B1F3A"/>
+  <circle cx="160" cy="100" r="76" fill="#132F54"/>
+  <path d="M160 34 L104 58 V102 C104 139 128 168 160 178 C192 168 216 139 216 102 V58 L160 34 Z" fill="#DC2626" stroke="#FFFFFF" stroke-width="4"/>
+  <path d="M138 104 L154 120 L184 88" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

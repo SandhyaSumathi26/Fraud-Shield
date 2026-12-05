@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Emergency 1930 cybercrime reporting">
+  <rect width="320" height="200" rx="16" fill="#991B1B"/>
+  <circle cx="96" cy="100" r="46" fill="#FFFFFF"/>
+  <text x="96" y="110" font-family="sans-serif" font-size="28" font-weight="900" fill="#991B1B" text-anchor="middle">1930</text>
+  <text x="218" y="88" font-family="sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">GOLDEN HOUR</text>
+  <text x="218" y="116" font-family="sans-serif" font-size="15" font-weight="bold" fill="#FEF08A" text-anchor="middle">CALL IMMEDIATELY</text>
+</svg>

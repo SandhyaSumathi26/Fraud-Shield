@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Family members discussing online safety together">
+  <rect width="320" height="200" rx="16" fill="#F0FDF4"/>
+  <circle cx="95" cy="78" r="26" fill="#FDBA74"/>
+  <path d="M58 168 C58 128, 132 128, 132 168 Z" fill="#0F766E"/>
+  <circle cx="225" cy="78" r="26" fill="#FDBA74"/>
+  <path d="M188 168 C188 128, 262 128, 262 168 Z" fill="#0B1F3A"/>
+  <circle cx="160" cy="96" r="20" fill="#FED7AA"/>
+  <path d="M132 168 C132 136, 188 136, 188 168 Z" fill="#1D4ED8"/>
+  <rect x="115" y="24" width="90" height="32" rx="10" fill="#FFFFFF" stroke="#0F766E" stroke-width="2.5"/>
+  <text x="160" y="45" font-family="sans-serif" font-size="13" font-weight="bold" fill="#0F766E" text-anchor="middle">SAFE WORD</text>
+</svg>
